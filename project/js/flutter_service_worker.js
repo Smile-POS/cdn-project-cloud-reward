@@ -6,19 +6,22 @@ const CACHE_NAME = 'flutter-app-cache';
 const RESOURCES = {
   "js/flutter_bootstrap.js": "9215ca4ebcc918dc87cb0c45fe4a8371",
   "js/isar.js": "9159c29d50944a72cc55ac51ac92de19",
-  "version.json": "7d772019226bf7d758790b6e9bb155e2",
-  "landing/index.html": "224f7ba6b2415053c432817af43264d4",
+  "boot.json": "b4a825148884ea8547a4bf08cd451dbf",
+  "version.json": "fee0d17ffe442458f13838de8017da2d",
+  "landing/index.html": "9d1ed5166b67afa606d9fb316c7e3a23",
   "splash/splash.js": "123c400b58bea74c1305ca3ac966748d",
   "splash/style.css": "abe257d68adfd0d8518f92e5fdf0d333",
-  "index.html": "fc792c9e8fff90e459d0977bc5f33216",
-  "/": "224f7ba6b2415053c432817af43264d4",
-  "js/main.dart.js": "802a6ea8f002bbac3c2503a1e2b690cb",
-  "web.config": "0d06d5db032c85355fcdb1916870fada",
+  "index.html": "882504b492598db0e90dfab0f7948502",
+  "/": "9d1ed5166b67afa606d9fb316c7e3a23",
+  "js/main.dart.js": "248c191130b522bf6a6d806c309326f1",
   "js/flutter.js": "24bc71911b75b5f8135c949e27a2984e",
+  "js/app_config.js": "417cc9f3166d1ae6f412fbca3dbadced",
+  "web.config": "0d06d5db032c85355fcdb1916870fada",
+  "cdn-project-cloud-reward.zip": "7388ab65ddafbb7762d820dba0e35cc9",
   "isar.wasm": "0563cd6e523c4a3beaddfaf8ba700246",
   "README.md": "81ffbdf05b943e8534c860ac346b926b",
   "favicon.png": "3cf64b0338e5a58c04fc6d0485bafec8",
-  "js/app_config.js": "5011596dfdacbf6d0522e2c2a6e2a1ae",
+  "parts.json": "58e0494c51d30eb3494f7c9198986bb9",
   "icons/Icon-192.png": "4655d8dfa7dddfb5d87f7818ebc3a9de",
   "icons/Icon-maskable-192.png": "4655d8dfa7dddfb5d87f7818ebc3a9de",
   "icons/Icon-maskable-512.png": "55fac8fc07f4f64b0ee317a45fc4657f",
@@ -394,9 +397,7 @@ const RESOURCES = {
   "canvaskit/chromium/canvaskit.wasm": "a726e3f75a84fcdf495a15817c63a35d",
   "canvaskit/canvaskit.js": "8331fe38e66b3a898c4f37648aaf7ee2",
   "canvaskit/canvaskit.wasm": "9b6a7830bf26959b200594729d73538e",
-  "canvaskit/skwasm_heavy.wasm": "b0be7910760d205ea4e011458df6ee01",
-  "parts.json": "58e0494c51d30eb3494f7c9198986bb9",
-  "boot.json": "e777468f004a14211f6989129034b462"
+  "canvaskit/skwasm_heavy.wasm": "b0be7910760d205ea4e011458df6ee01"
 };
 // The application shell files that are downloaded before a service worker can
 // start.
