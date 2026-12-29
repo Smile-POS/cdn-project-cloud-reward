@@ -31,7 +31,7 @@ window.APP_ENVIRONMENTS = {
     path: "",
   },
   production: {
-    url: "https://cdn.jsdelivr.net/gh/Smile-POS/cdn-project-cloud-reward@v1.0.6/project/js/",
+    url: "https://cdn.jsdelivr.net/gh/Smile-POS/cdn-project-cloud-reward@v1.0.7/project/js/",
     version: "",
     path: "",
   },
